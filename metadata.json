@@ -1,0 +1,8 @@
+{
+  "name": "Huyền Tàng AI — Siêu Ứng Dụng Huyền Học & Tiên Tri Toàn Diện",
+  "description": "Nền tảng nghiên cứu, tính toán và luận giải huyền học toàn diện A-Z kết hợp 20+ trường phái Đông Tây cổ kim, cơ sở dữ liệu SQLite cục bộ, tìm kiếm trực tuyến và AI phân tích đa cấp độ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
